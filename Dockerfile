@@ -10,7 +10,7 @@ RUN cd frontend-angular && npm ci
 COPY frontend-angular/ frontend-angular/
 RUN cd frontend-angular && npm run build
 
-FROM mcr.microsoft.com/dotnet/sdk:8.0@sha256:78235e09001f52b6592c458ac010775ebac6725422e80cd0c1650590f67b2743 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0@sha256:65f3c7c6a25a239ab3e6719f2896147e7b68242ff2d8818dd70498bde6ef8bea AS build
 WORKDIR /src
 COPY Directory.Build.props Tafseel.sln ./
 COPY src/Tafseel.Domain/Tafseel.Domain.csproj src/Tafseel.Domain/packages.lock.json src/Tafseel.Domain/
