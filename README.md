@@ -8,9 +8,9 @@ The platform supports Arabic and English experiences and includes dedicated work
 
 **Live site:** https://tafseel.runasp.net/en/
 
-![Tafseel home page, English](docs/screenshots/tafseel-home-en.png)
+<img src="https://github.com/user-attachments/assets/77554697-1e0f-4380-80ad-0eeedba072b0" alt="Tafseel home page, English" width="800" />
 
-![Tafseel home page, Arabic (RTL)](docs/screenshots/tafseel-home-ar.png)
+<img src="https://github.com/user-attachments/assets/93dbca8b-e9a3-4da0-b870-1da6c1452565" alt="Tafseel home page, Arabic (RTL)" width="800" />
 
 ---
 
