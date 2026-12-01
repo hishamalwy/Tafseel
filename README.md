@@ -4,6 +4,14 @@ Tafseel is a bilingual educational marketplace that connects students with verif
 
 The platform supports Arabic and English experiences and includes dedicated workflows for students, teachers, reviewers, finance operators, and administrators.
 
+## Screenshots
+
+**Live site:** https://tafseel.runasp.net/en/
+
+![Tafseel home page, English](docs/screenshots/tafseel-home-en.png)
+
+![Tafseel home page, Arabic (RTL)](docs/screenshots/tafseel-home-ar.png)
+
 ---
 
 ## Tech Stack
